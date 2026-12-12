@@ -1,47 +1,24 @@
 # Python Projects
 
-## Alfabe
+A collection of small Python tools and apps: desktop utilities, a Telegram bot and computer-vision experiments. Each project has its own folder and README.
 
-[A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [J](#j) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [X](#x) | [Y](#y) | [Z](#z)
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [CodeSnap](CodeSnap/) | Turns code from the clipboard into a syntax-highlighted PNG | Pillow, Pygments, rich |
+| [DevonicCEObot](DevonicCEObot/) | Telegram bot that posts trading signals and daily summaries to a channel | python-telegram-bot |
+| [Gesture Volume Control](Gesture-Volume-Control/) | Controls Windows volume with hand gestures through the webcam | OpenCV, MediaPipe, pycaw |
+| [Devonic VPN](VPN/) | Terminal tool that finds a working free proxy and routes traffic through it | requests, colorama |
 
-## C
+## Getting started
 
-### CodeSnap
+```bash
+git clone https://github.com/devonicCEO/Python-Projects.git
+cd Python-Projects/<project-folder>
+pip install -r requirements.txt
+```
 
-- [Faq Accordion](CodeSnap/)
+Then follow the README inside that project's folder.
 
+## Requirements
 
-<p align="center">
-    <img src="faq_accordion/preview.png" style="max-width: 100%; max-height: 400px; object-fit: contain;" alt="Faq Accordion Single Page">
-</p>
-
-## R
-    
-### Recipe Single Page
-
-- [Recipe Single Page](Ricepe-Single-Page/)
-- [Live Demo](https://fp-recipe-single-1445c.web.app/)
-
-<p align="center">
-    <img src="Ricepe-Single-Page/preview.jpg" style="max-width: 100%; max-height: 400px; object-fit: contain;" alt="Recipe Single Page">
-</p>
-
-## S
-
-### Social Links Single Page
-
-- [Social Links Profile Main](social-links-profile-main/)
-- [Live Demo](https://fp-social-links-1445c.web.app/)
-
-<p align="center">
-    <img src="social-links-profile-main/preview.jpg" style="max-width: 100%; max-height: 400px; object-fit: contain;" alt="Social Links Profile Page">
-</p>
-
-### Statik Portfolio Web Site
-
-- [Statik Portfolio Site](Statik-Portfolio-Site/)
-- [Live Demo](https://fp-statik-portfolio-1445c.web.app/)
-
-<p align="center">
-    <img src="Statik-Portfolio-Site/preview.png" style="max-width: 100%; max-height: 400px; object-fit: contain;" alt="Statik Portfolio Web Site">
-</p>
+Python 3.9 or newer. Gesture Volume Control only works on Windows.

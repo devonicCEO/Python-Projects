@@ -1,0 +1,4 @@
+pillow
+pygments
+rich
+pyperclip

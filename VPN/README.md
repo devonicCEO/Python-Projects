@@ -38,8 +38,8 @@ Terminal tabanlı, renkli arayüze sahip bir **otomatik ücretsiz proxy bağlant
 
 ```bash
 # 1) Depoyu klonla
-git clone https://github.com/devonicCEO/VPN.git
-cd VPN
+git clone https://github.com/devonicCEO/Python-Projects.git
+cd Python-Projects/VPN
 
 # 2) (Önerilen) Sanal ortam oluştur
 python -m venv .venv
